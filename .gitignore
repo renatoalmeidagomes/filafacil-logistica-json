@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Ambiente virtual
+.venv/
+
+# Dados e logs gerados pela aplicação (nunca versionar)
+dados/
+logs/
+
+# Editor / sistema
+.vscode/
+.idea/
+.DS_Store

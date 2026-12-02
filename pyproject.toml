@@ -1,0 +1,7 @@
+[project]
+name = "filafacil-logistica-json"
+version = "0.1.0"
+description = "Pickup management CLI with local JSON persistence (Python standard library only)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
